@@ -1,0 +1,16 @@
+Name:                     open-webui
+Namespace:                ai
+Labels:                   <none>
+Annotations:              <none>
+Selector:                 app=open-webui
+Type:                     ClusterIP
+IP Family Policy:         SingleStack
+IP Families:              IPv4
+IP:                       10.96.16.45
+IPs:                      10.96.16.45
+Port:                     <unset>  8080/TCP
+TargetPort:               8080/TCP
+Endpoints:                10.244.2.3:8080
+Session Affinity:         None
+Internal Traffic Policy:  Cluster
+Events:                   <none>

@@ -1,0 +1,13 @@
+Name:             openwebui
+Labels:           <none>
+Namespace:        ai
+Address:          
+Ingress Class:    nginx
+Default backend:  <default>
+Rules:
+  Host        Path  Backends
+  ----        ----  --------
+  ai.local    
+              /   open-webui:8080 (10.244.2.3:8080)
+Annotations:  <none>
+Events:       <none>

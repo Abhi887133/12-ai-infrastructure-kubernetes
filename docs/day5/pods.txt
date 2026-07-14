@@ -1,0 +1,5 @@
+NAME                          READY   STATUS    RESTARTS        AGE     IP           NODE                  NOMINATED NODE   READINESS GATES
+ai-test-778ccf8d65-tfhrm      1/1     Running   1               24h     10.244.2.2   dev-cluster-worker2   <none>           <none>
+ollama-5dcb98ffdd-n9gkq       1/1     Running   1 (3h41m ago)   24h     10.244.1.3   dev-cluster-worker    <none>           <none>
+open-webui-75cbdf754b-cmm5c   1/1     Running   1 (3h41m ago)   22h     10.244.2.3   dev-cluster-worker2   <none>           <none>
+open-webui-85658cbcf9-cz9n8   0/1     Running   0               2m46s   10.244.2.5   dev-cluster-worker2   <none>           <none>

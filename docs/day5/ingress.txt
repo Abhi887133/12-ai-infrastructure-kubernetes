@@ -1,0 +1,2 @@
+NAME        CLASS   HOSTS      ADDRESS   PORTS   AGE
+openwebui   nginx   ai.local             80      102m
