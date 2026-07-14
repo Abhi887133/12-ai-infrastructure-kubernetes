@@ -1,0 +1,36 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: ai-test
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: ai-test
+
+  template:
+
+    metadata:
+      labels:
+        app: ai-test
+
+    spec:
+
+      containers:
+
+      - name: nginx
+
+        image: nginx:stable
+
+        resources:
+
+          requests:
+            cpu: 200m
+            memory: 256Mi
+
+          limits:
+            cpu: 500m
+            memory: 512Mi

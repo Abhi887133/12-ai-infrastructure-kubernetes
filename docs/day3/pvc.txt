@@ -1,0 +1,2 @@
+NAME             STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   AGE
+ollama-storage   Bound    pvc-9a9ad9b0-f233-4efe-97ba-748d40c2da1b   5Gi        RWO            standard       83m

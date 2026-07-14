@@ -1,0 +1,41 @@
+Name:                   ollama
+Namespace:              ai
+CreationTimestamp:      Mon, 13 Jul 2026 09:57:29 +0000
+Labels:                 <none>
+Annotations:            deployment.kubernetes.io/revision: 1
+Selector:               app=ollama
+Replicas:               1 desired | 1 updated | 1 total | 1 available | 0 unavailable
+StrategyType:           RollingUpdate
+MinReadySeconds:        0
+RollingUpdateStrategy:  25% max unavailable, 25% max surge
+Pod Template:
+  Labels:  app=ollama
+  Containers:
+   ollama:
+    Image:      ollama/ollama:latest
+    Port:       11434/TCP
+    Host Port:  0/TCP
+    Limits:
+      cpu:     1
+      memory:  2Gi
+    Requests:
+      cpu:        500m
+      memory:     1Gi
+    Environment:  <none>
+    Mounts:
+      /root/.ollama from models (rw)
+  Volumes:
+   models:
+    Type:          PersistentVolumeClaim (a reference to a PersistentVolumeClaim in the same namespace)
+    ClaimName:     ollama-storage
+    ReadOnly:      false
+  Node-Selectors:  <none>
+  Tolerations:     <none>
+Conditions:
+  Type           Status  Reason
+  ----           ------  ------
+  Available      True    MinimumReplicasAvailable
+  Progressing    True    NewReplicaSetAvailable
+OldReplicaSets:  <none>
+NewReplicaSet:   ollama-5dcb98ffdd (1/1 replicas created)
+Events:          <none>

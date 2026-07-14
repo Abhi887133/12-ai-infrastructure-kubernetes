@@ -1,0 +1,4 @@
+NAME                        CPU(cores)   CPU(%)   MEMORY(bytes)   MEMORY(%)   
+dev-cluster-control-plane   156m         3%       710Mi           9%          
+dev-cluster-worker          26m          0%       154Mi           1%          
+dev-cluster-worker2         22m          0%       163Mi           2%          

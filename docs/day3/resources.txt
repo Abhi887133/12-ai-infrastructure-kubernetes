@@ -1,0 +1,14 @@
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/ai-test-778ccf8d65-tfhrm   1/1     Running   0          93m
+pod/ollama-5dcb98ffdd-n9gkq    1/1     Running   0          82m
+
+NAME             TYPE        CLUSTER-IP    EXTERNAL-IP   PORT(S)     AGE
+service/ollama   ClusterIP   10.96.51.98   <none>        11434/TCP   81m
+
+NAME                      READY   UP-TO-DATE   AVAILABLE   AGE
+deployment.apps/ai-test   1/1     1            1           93m
+deployment.apps/ollama    1/1     1            1           82m
+
+NAME                                 DESIRED   CURRENT   READY   AGE
+replicaset.apps/ai-test-778ccf8d65   1         1         1       93m
+replicaset.apps/ollama-5dcb98ffdd    1         1         1       82m

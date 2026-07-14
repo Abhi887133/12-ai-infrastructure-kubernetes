@@ -1,0 +1,2 @@
+NAME       AGE     REQUEST                                                        LIMIT
+ai-quota   8m55s   pods: 1/10, requests.cpu: 200m/4, requests.memory: 256Mi/6Gi   limits.cpu: 500m/6, limits.memory: 512Mi/8Gi
